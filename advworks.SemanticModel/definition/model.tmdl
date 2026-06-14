@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DirectLake - dev_lakehouse"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DirectLakeOnOneLakeInWeb","WebModelingEdit"]
+
+ref table adventureworks_vendors
+ref table adventureworks_orders
+ref table adventureworks_vendorproduct
+ref table adventureworks_customers
+ref table adventureworks_productcategories
+ref table adventureworks_productsubcategories
+ref table adventureworks_employees
+ref table adventureworks_products
+

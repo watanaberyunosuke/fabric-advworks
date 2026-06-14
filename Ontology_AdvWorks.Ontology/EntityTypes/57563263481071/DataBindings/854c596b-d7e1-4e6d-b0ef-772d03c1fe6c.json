@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/ontology/dataBinding/1.0.0/schema.json",
+  "id": "854c596b-d7e1-4e6d-b0ef-772d03c1fe6c",
+  "dataBindingConfiguration": {
+    "dataBindingType": "NonTimeSeries",
+    "propertyBindings": [
+      {
+        "sourceColumnName": "CustomerID_FK",
+        "targetPropertyId": "2763213037759315510"
+      },
+      {
+        "sourceColumnName": "DueDate",
+        "targetPropertyId": "2763213037450802239"
+      },
+      {
+        "sourceColumnName": "EmployeeID_FK",
+        "targetPropertyId": "2763213038364498126"
+      },
+      {
+        "sourceColumnName": "Freight",
+        "targetPropertyId": "2763213040955430291"
+      },
+      {
+        "sourceColumnName": "LineTotal",
+        "targetPropertyId": "2763213041170555354"
+      },
+      {
+        "sourceColumnName": "OrderDate",
+        "targetPropertyId": "2763213041201177148"
+      },
+      {
+        "sourceColumnName": "OrderQty",
+        "targetPropertyId": "2763213040690852893"
+      },
+      {
+        "sourceColumnName": "ProductID_FK",
+        "targetPropertyId": "2763213040456867008"
+      },
+      {
+        "sourceColumnName": "SalesOrderDetailID_K",
+        "targetPropertyId": "2763213040066673555"
+      },
+      {
+        "sourceColumnName": "SalesOrderID",
+        "targetPropertyId": "2763213037314014017"
+      },
+      {
+        "sourceColumnName": "ShipDate",
+        "targetPropertyId": "2763213037947499612"
+      },
+      {
+        "sourceColumnName": "SubTotal",
+        "targetPropertyId": "2763213041189632362"
+      },
+      {
+        "sourceColumnName": "TaxAmt",
+        "targetPropertyId": "2763213040981318977"
+      },
+      {
+        "sourceColumnName": "TotalDue",
+        "targetPropertyId": "2763213040313720446"
+      },
+      {
+        "sourceColumnName": "UnitPrice",
+        "targetPropertyId": "2763213041303600843"
+      },
+      {
+        "sourceColumnName": "UnitPriceDiscount",
+        "targetPropertyId": "2763213038033953774"
+      }
+    ],
+    "sourceTableProperties": {
+      "sourceType": "LakehouseTable",
+      "workspaceId": "00000000-0000-0000-0000-000000000000",
+      "itemId": "1ffc433a-05a6-8560-4ac1-a265ecae7a70",
+      "sourceTableName": "adventureworks_orders",
+      "sourceSchema": "advworks"
+    }
+  }
+}

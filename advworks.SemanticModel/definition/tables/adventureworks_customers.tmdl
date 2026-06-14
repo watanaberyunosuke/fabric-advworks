@@ -1,0 +1,48 @@
+table adventureworks_customers
+	lineageTag: 841eb02d-c578-4d08-8b41-2d6e1d372ecc
+	sourceLineageTag: [advworks].[adventureworks_customers]
+
+	column CustomerID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: 62749468-0ba3-46a8-b6cf-c5fe271498c3
+		sourceLineageTag: CustomerID_K
+		summarizeBy: none
+		sourceColumn: CustomerID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column FirstName
+		dataType: string
+		lineageTag: 6c1fac06-423b-4410-b459-79572a02a836
+		sourceLineageTag: FirstName
+		summarizeBy: none
+		sourceColumn: FirstName
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastName
+		dataType: string
+		lineageTag: 8613a5f6-8f00-4d1e-b833-977e3953328a
+		sourceLineageTag: LastName
+		summarizeBy: none
+		sourceColumn: LastName
+
+		annotation SummarizationSetBy = Automatic
+
+	column FullName
+		dataType: string
+		lineageTag: 0336817d-e604-410e-a1b2-ee1ff37761d0
+		sourceLineageTag: FullName
+		summarizeBy: none
+		sourceColumn: FullName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_customers = entity
+		mode: directLake
+		source
+			entityName: adventureworks_customers
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

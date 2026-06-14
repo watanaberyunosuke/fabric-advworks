@@ -1,0 +1,31 @@
+table adventureworks_vendorproduct
+	lineageTag: fd827487-5da6-41b3-a861-8c51e68ccbf9
+	sourceLineageTag: [advworks].[adventureworks_vendorproduct]
+
+	column ProductID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fdcc204-4ac3-4b96-9576-3c63dcf01b45
+		sourceLineageTag: ProductID_FK
+		summarizeBy: none
+		sourceColumn: ProductID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	column VendorID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: a90cfb09-b74c-4ee1-ad8d-5aecc4a2d85d
+		sourceLineageTag: VendorID_FK
+		summarizeBy: none
+		sourceColumn: VendorID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_vendorproduct = entity
+		mode: directLake
+		source
+			entityName: adventureworks_vendorproduct
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

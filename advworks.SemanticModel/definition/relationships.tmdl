@@ -1,0 +1,28 @@
+relationship 5f9219d0-274c-2f11-1d2a-bc28a2b60e5e
+	fromColumn: adventureworks_productsubcategories.CategoryID_FK
+	toColumn: adventureworks_productcategories.CategoryID_K
+
+relationship 4cc7ae33-916a-6f7b-4842-848c4dadc8c6
+	fromColumn: adventureworks_vendorproduct.VendorID_FK
+	toColumn: adventureworks_vendors.VendorID_K
+
+relationship b3759b7b-217f-b936-bada-12be68a9a827
+	fromColumn: adventureworks_vendorproduct.ProductID_FK
+	toColumn: adventureworks_products.ProductID_K
+
+relationship 5f69b928-65d6-0ff9-56e3-da9da34599cf
+	fromColumn: adventureworks_orders.ProductID_FK
+	toColumn: adventureworks_products.ProductID_K
+
+relationship f05bfbcc-2933-4c11-661b-5f34de23007d
+	fromColumn: adventureworks_orders.EmployeeID_FK
+	toColumn: adventureworks_employees.EmployeeID_K
+
+relationship b5481506-2f79-f740-c3dc-57e1c61fe9ed
+	fromColumn: adventureworks_orders.CustomerID_FK
+	toColumn: adventureworks_customers.CustomerID_K
+
+relationship 3ddffed2-d676-babe-ac47-58fe8de687d9
+	fromColumn: adventureworks_products.SubCategoryID_FK
+	toColumn: adventureworks_productsubcategories.SubCategoryID_K
+

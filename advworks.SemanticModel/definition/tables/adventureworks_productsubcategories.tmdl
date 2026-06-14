@@ -1,0 +1,40 @@
+table adventureworks_productsubcategories
+	lineageTag: 3d45e6ff-8812-45b0-a417-1a076dc2da06
+	sourceLineageTag: [advworks].[adventureworks_productsubcategories]
+
+	column SubCategoryID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: 06eed7ac-2cce-40e4-8344-4d67a25e149f
+		sourceLineageTag: SubCategoryID_K
+		summarizeBy: none
+		sourceColumn: SubCategoryID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column CategoryID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: fa8b5b5e-b884-4abd-b3b0-c1eed6b11ea7
+		sourceLineageTag: CategoryID_FK
+		summarizeBy: none
+		sourceColumn: CategoryID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubCategoryName
+		dataType: string
+		lineageTag: c5c6b496-1442-42df-aa10-443b589e51ce
+		sourceLineageTag: SubCategoryName
+		summarizeBy: none
+		sourceColumn: SubCategoryName
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_productsubcategories = entity
+		mode: directLake
+		source
+			entityName: adventureworks_productsubcategories
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

@@ -1,0 +1,59 @@
+table adventureworks_vendors
+	lineageTag: 67579ad3-6190-4041-8bb0-be37dd9f34f1
+	sourceLineageTag: [advworks].[adventureworks_vendors]
+
+	column VendorID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: bc0ae068-a94c-4ec1-a66d-63c16a9474f8
+		sourceLineageTag: VendorID_K
+		summarizeBy: none
+		sourceColumn: VendorID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column VendorName
+		dataType: string
+		lineageTag: d9a16ccb-8e73-48a0-bcde-c04951797384
+		sourceLineageTag: VendorName
+		summarizeBy: none
+		sourceColumn: VendorName
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountNumber
+		dataType: string
+		lineageTag: 71237215-a42b-4afe-b803-0f10fcb6a31c
+		sourceLineageTag: AccountNumber
+		summarizeBy: none
+		sourceColumn: AccountNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreditRating
+		dataType: int64
+		formatString: 0
+		lineageTag: a50f75d5-b51a-4ef4-9a15-c7c67ce03454
+		sourceLineageTag: CreditRating
+		summarizeBy: none
+		sourceColumn: CreditRating
+
+		annotation SummarizationSetBy = Automatic
+
+	column ActiveFlag
+		dataType: int64
+		formatString: 0
+		lineageTag: f09ee523-b850-4d9c-ad08-c7065ad1d43a
+		sourceLineageTag: ActiveFlag
+		summarizeBy: none
+		sourceColumn: ActiveFlag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_vendors = entity
+		mode: directLake
+		source
+			entityName: adventureworks_vendors
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

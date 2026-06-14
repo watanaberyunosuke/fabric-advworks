@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/ontology/dataBinding/1.0.0/schema.json",
+  "id": "9c2b19e9-46b3-453b-aa39-82079226abdd",
+  "dataBindingConfiguration": {
+    "dataBindingType": "NonTimeSeries",
+    "propertyBindings": [
+      {
+        "sourceColumnName": "CustomerID_K",
+        "targetPropertyId": "2754841919466857398"
+      },
+      {
+        "sourceColumnName": "FirstName",
+        "targetPropertyId": "2754841920530813656"
+      },
+      {
+        "sourceColumnName": "FullName",
+        "targetPropertyId": "2754841918544084576"
+      },
+      {
+        "sourceColumnName": "LastName",
+        "targetPropertyId": "2754841922179327171"
+      }
+    ],
+    "sourceTableProperties": {
+      "sourceType": "LakehouseTable",
+      "workspaceId": "00000000-0000-0000-0000-000000000000",
+      "itemId": "1ffc433a-05a6-8560-4ac1-a265ecae7a70",
+      "sourceTableName": "adventureworks_customers",
+      "sourceSchema": "advworks"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+table adventureworks_employees
+	lineageTag: bf8cce6d-2f99-4c72-a6fc-4a71193f5785
+	sourceLineageTag: [advworks].[adventureworks_employees]
+
+	column EmployeeID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: 62ca2ad6-2b6f-4cda-a7d9-cd91c8bdf86a
+		sourceLineageTag: EmployeeID_K
+		summarizeBy: none
+		sourceColumn: EmployeeID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column ManagerID
+		dataType: string
+		lineageTag: 5257c28b-de22-472e-99c7-ebac14f06ca5
+		sourceLineageTag: ManagerID
+		summarizeBy: none
+		sourceColumn: ManagerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmployeeFullName
+		dataType: string
+		lineageTag: 091fb85e-618a-49ea-ac70-b860403e3b7a
+		sourceLineageTag: EmployeeFullName
+		summarizeBy: none
+		sourceColumn: EmployeeFullName
+
+		annotation SummarizationSetBy = Automatic
+
+	column JobTitle
+		dataType: string
+		lineageTag: d4d06d91-8802-41f2-9cce-2e67ad3b1500
+		sourceLineageTag: JobTitle
+		summarizeBy: none
+		sourceColumn: JobTitle
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrganizationLevel
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ae0d674-579c-4806-8ad3-9538fb5fbad2
+		sourceLineageTag: OrganizationLevel
+		summarizeBy: none
+		sourceColumn: OrganizationLevel
+
+		annotation SummarizationSetBy = Automatic
+
+	column MaritalStatus
+		dataType: string
+		lineageTag: 7ca73fd2-0170-4702-a117-716bc8eeca60
+		sourceLineageTag: MaritalStatus
+		summarizeBy: none
+		sourceColumn: MaritalStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: b70097c3-3078-4145-8a9c-e8647e63c5eb
+		sourceLineageTag: Gender
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column Territory
+		dataType: string
+		lineageTag: 4dedbf96-2134-4f95-a63e-b8adf9215c87
+		sourceLineageTag: Territory
+		summarizeBy: none
+		sourceColumn: Territory
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: b4840cc4-27d6-45a0-bd26-150c1cf7c6af
+		sourceLineageTag: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Group
+		dataType: string
+		lineageTag: d6e1d1eb-09a2-4340-bc78-e2685a9fb4c8
+		sourceLineageTag: Group
+		summarizeBy: none
+		sourceColumn: Group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_employees = entity
+		mode: directLake
+		source
+			entityName: adventureworks_employees
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

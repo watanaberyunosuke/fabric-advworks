@@ -1,0 +1,90 @@
+table adventureworks_products
+	lineageTag: 1d5b56d7-c7c2-4aed-8dd8-91edb4f7237f
+	sourceLineageTag: [advworks].[adventureworks_products]
+
+	column ProductID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: 51a03ecf-1226-492e-96ff-835fd2543d51
+		sourceLineageTag: ProductID_K
+		summarizeBy: none
+		sourceColumn: ProductID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductNumber
+		dataType: string
+		lineageTag: 65f2a9e0-255b-40c5-be6b-f7319cde8ac5
+		sourceLineageTag: ProductNumber
+		summarizeBy: none
+		sourceColumn: ProductNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductName
+		dataType: string
+		lineageTag: ba871c2c-c4be-4d26-a89b-36d9627dba56
+		sourceLineageTag: ProductName
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModelName
+		dataType: string
+		lineageTag: 54123deb-2ae8-4f74-95f8-adefa155b521
+		sourceLineageTag: ModelName
+		summarizeBy: none
+		sourceColumn: ModelName
+
+		annotation SummarizationSetBy = Automatic
+
+	column MakeFlag
+		dataType: int64
+		formatString: 0
+		lineageTag: 1487b10d-d7af-4731-960f-6830ec694d46
+		sourceLineageTag: MakeFlag
+		summarizeBy: sum
+		sourceColumn: MakeFlag
+
+		annotation SummarizationSetBy = Automatic
+
+	column StandardCost
+		dataType: double
+		lineageTag: 3dd99cb6-4bb6-491a-878d-ad60a0b58190
+		sourceLineageTag: StandardCost
+		summarizeBy: sum
+		sourceColumn: StandardCost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ListPrice
+		dataType: double
+		lineageTag: 9826112e-c439-4c30-afc4-fbb856fe29d9
+		sourceLineageTag: ListPrice
+		summarizeBy: sum
+		sourceColumn: ListPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SubCategoryID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: 12f5b60a-c6cb-4702-aded-b6453fcb9bb8
+		sourceLineageTag: SubCategoryID_FK
+		summarizeBy: none
+		sourceColumn: SubCategoryID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_products = entity
+		mode: directLake
+		source
+			entityName: adventureworks_products
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+

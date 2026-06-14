@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "advworks"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a9335809-ab01-aeca-468b-7f18dc380e4f"
+  }
+}

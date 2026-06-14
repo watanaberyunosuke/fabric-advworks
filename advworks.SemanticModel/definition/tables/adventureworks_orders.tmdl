@@ -1,0 +1,175 @@
+table adventureworks_orders
+	lineageTag: ea5cbf1d-d2f4-4fbe-886f-876cc97f8c82
+	sourceLineageTag: [advworks].[adventureworks_orders]
+
+	column SalesOrderDetailID_K
+		dataType: int64
+		formatString: 0
+		lineageTag: a52c8fb5-d83d-4a64-b6f0-67b67941cca5
+		sourceLineageTag: SalesOrderDetailID_K
+		summarizeBy: sum
+		sourceColumn: SalesOrderDetailID_K
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: string
+		lineageTag: cb4d9368-2dac-4fb7-a29c-ca6956e6cc28
+		sourceLineageTag: OrderDate
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column DueDate
+		dataType: string
+		lineageTag: db9c2925-1ab0-4641-b3ae-4ace191067b8
+		sourceLineageTag: DueDate
+		summarizeBy: none
+		sourceColumn: DueDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShipDate
+		dataType: string
+		lineageTag: 1264faaf-1303-4b3b-80a8-83e36a5f2c4f
+		sourceLineageTag: ShipDate
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmployeeID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: af11f978-4559-4681-9f7e-bd8bd1753b6d
+		sourceLineageTag: EmployeeID_FK
+		summarizeBy: none
+		sourceColumn: EmployeeID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: 8397c187-e25f-46a4-b579-1b5da5baf9ea
+		sourceLineageTag: CustomerID_FK
+		summarizeBy: none
+		sourceColumn: CustomerID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubTotal
+		dataType: double
+		lineageTag: 1d12fa2b-035f-4b17-8d5e-f5ada75e4f98
+		sourceLineageTag: SubTotal
+		summarizeBy: sum
+		sourceColumn: SubTotal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TaxAmt
+		dataType: double
+		lineageTag: e5412a9c-368f-41d7-b418-21a1a8ff2cd1
+		sourceLineageTag: TaxAmt
+		summarizeBy: sum
+		sourceColumn: TaxAmt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Freight
+		dataType: double
+		lineageTag: 436a6601-b01d-4bc7-a3a4-21ad0ff6b359
+		sourceLineageTag: Freight
+		summarizeBy: sum
+		sourceColumn: Freight
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotalDue
+		dataType: double
+		lineageTag: 356842ac-fe65-4c53-adc1-4ebd60b48610
+		sourceLineageTag: TotalDue
+		summarizeBy: sum
+		sourceColumn: TotalDue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ProductID_FK
+		dataType: int64
+		formatString: 0
+		lineageTag: 6267d1ac-c782-45b1-aa31-08b9ff6c1452
+		sourceLineageTag: ProductID_FK
+		summarizeBy: none
+		sourceColumn: ProductID_FK
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderQty
+		dataType: int64
+		formatString: 0
+		lineageTag: 764af3b3-1078-40a3-ae03-47760b210aa1
+		sourceLineageTag: OrderQty
+		summarizeBy: sum
+		sourceColumn: OrderQty
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitPrice
+		dataType: double
+		lineageTag: 76940241-199e-4774-8583-03abe86cd093
+		sourceLineageTag: UnitPrice
+		summarizeBy: sum
+		sourceColumn: UnitPrice
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UnitPriceDiscount
+		dataType: double
+		lineageTag: 7d9f1b34-f1aa-4a97-bda5-8292068d5d68
+		sourceLineageTag: UnitPriceDiscount
+		summarizeBy: sum
+		sourceColumn: UnitPriceDiscount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column LineTotal
+		dataType: double
+		lineageTag: b6ff8021-09d1-4340-853e-ff49a71bcdcb
+		sourceLineageTag: LineTotal
+		summarizeBy: sum
+		sourceColumn: LineTotal
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SalesOrderID
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bb71794-c61e-49a7-b34c-4c098c55f666
+		sourceLineageTag: SalesOrderID
+		summarizeBy: count
+		sourceColumn: SalesOrderID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition adventureworks_orders = entity
+		mode: directLake
+		source
+			entityName: adventureworks_orders
+			schemaName: advworks
+			expressionSource: 'DirectLake - dev_lakehouse'
+
